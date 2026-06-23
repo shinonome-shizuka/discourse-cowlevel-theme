@@ -1,20 +1,28 @@
 {
-  "name": "My Custom Theme",
-  "about_url": "",
+  "name": "CowLevel Discourse Theme",
+  "about_url": "https://cowlevel.net",
   "license_url": "",
   "assets": {},
   "color_schemes": {
-    "light": {
-      "primary": "222222",
-      "secondary": "ffffff",
-      "tertiary": "0088cc",
-      "quaternary": "e45735",
-      "header_background": "ffffff",
-      "header_primary": "333333",
-      "highlight": "f9ca24",
-      "danger": "e3342f",
-      "success": "38a169",
-      "love": "fa6c8d"
+    "cowlevel_dark": {
+      "primary": "bcc0cc",
+      "secondary": "2c2c41",
+      "tertiary": "42e0ff",
+      "quaternary": "42e0ff",
+      "header_background": "272838",
+      "header_primary": "bcc0cc",
+      "highlight": "50E3C2",
+      "danger": "fc425f",
+      "success": "5C7B28",
+      "love": "f422b0",
+      "selected": "272838",
+      "hover": "272838",
+      "header_primary_low": "5c5e6a",
+      "primary-medium": "697597",
+      "primary-low-mid": "5c5e6a",
+      "primary-low": "1F2233",
+      "primary-very-low": "24293B"
     }
-  }
+  },
+  "components": []
 }

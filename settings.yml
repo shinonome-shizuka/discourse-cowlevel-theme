@@ -1,0 +1,9 @@
+show_custom_header:
+  default: true
+  type: bool
+  description: "Show custom cowlevel.net-style header background"
+
+use_custom_icons:
+  default: true
+  type: bool
+  description: "Use FontAwesome icons matching cowlevel.net palette"
