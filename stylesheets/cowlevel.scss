@@ -1,0 +1,65 @@
+.d-header {
+  box-shadow: none;
+  border-bottom: 1px solid #1F2233;
+}
+
+.d-header-icons .d-icon {
+  color: #bcc0cc;
+}
+
+.topic-list-item {
+  border-bottom: 1px solid rgba(#bcc0cc, 0.08);
+}
+
+.btn {
+  border-radius: 5px;
+}
+
+.btn.btn-primary {
+  background-color: #f422b0;
+  color: #ffffff;
+  &:hover {
+    background-color: darken(#f422b0, 10%);
+  }
+}
+
+.btn.btn-danger {
+  background-color: #fc425f;
+  color: #ffffff;
+}
+
+.user-card,
+.group-card {
+  border-radius: 5px;
+}
+
+input,
+select,
+textarea {
+  border-radius: 5px;
+  background-color: #24293B !important;
+  border-color: #1F2233 !important;
+  color: #bcc0cc !important;
+}
+
+.badge-category {
+  border-radius: 3px;
+}
+
+.mention {
+  background: #24293B;
+  color: #42e0ff;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1F2233;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #5c5e6a;
+  border-radius: 4px;
+}

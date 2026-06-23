@@ -1,0 +1,5 @@
+en:
+  theme_metadata:
+    description: "CowLevel.net-inspired dark theme for Discourse"
+  show_custom_header: "Show custom header background"
+  use_custom_icons: "Use custom icon colors"
